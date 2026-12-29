@@ -9,7 +9,7 @@
 | 🌟AppCleaner          | 软件卸载       |
 | APTV                | 电视直播       |
 | 🌟Bitwarden           | 密码管理       |
-| 🌟Bob                 | 翻译 & OCR    |
+| 🌟Bob | Easydict                 | 翻译 & OCR    |
 | calibre             | 书籍管理       |
 | 🌟Espanso             | 输入快捷替换    |
 | KeepingYouAwake     | 保持唤醒       |
